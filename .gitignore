@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+secure_data/user_face.jpg
+temp_frame.jpg
+.ipynb_checkpoints
